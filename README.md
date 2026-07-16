@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>موقعي الشخصي</title>
+    <title>موقع سارة الشخصي</title>
     <style>
-        /* تصميم الخلفية والألوان العامة */
+        /* تصميم الخلفية بالألوان الخضراء المنعشة */
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #a8ff78 0%, #78ffd6 100%);
             color: #333;
             display: flex;
             justify-content: center;
@@ -24,31 +24,34 @@
             background: rgba(255, 255, 255, 0.95);
             padding: 40px;
             border-radius: 20px;
-            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
             max-width: 450px;
             width: 100%;
             text-align: center;
             backdrop-filter: blur(10px);
         }
 
-        /* صورة الملف الشخصي الدائرية */
-        .profile-img {
-            width: 120px;
-            height: 120px;
+        /* دائرة الإيموجي الوردي */
+        .emoji-avatar {
+            font-size: 80px; /* حجم الإيموجي */
+            background-color: #ffe3ec; /* خلفية وردية لطيفة دائرية */
+            width: 130px;
+            height: 130px;
+            line-height: 130px;
             border-radius: 50%;
-            border: 4px solid #764ba2;
-            object-fit: cover;
-            margin-bottom: 20px;
+            margin: 0 auto 20px auto;
+            border: 4px solid #11998e;
+            display: inline-block;
         }
 
         h1 {
-            color: #4a148c;
+            color: #11998e;
             margin: 10px 0;
             font-size: 28px;
         }
 
         .title {
-            color: #764ba2;
+            color: #2ab7ca;
             font-size: 18px;
             font-weight: bold;
             margin-bottom: 20px;
@@ -60,7 +63,7 @@
             color: #555;
         }
 
-        /* أزرار التواصل الاجتماعي */
+        /* أزرار التواصل باللون الأخضر */
         .social-links {
             margin-top: 30px;
             display: flex;
@@ -69,7 +72,7 @@
         }
 
         .btn {
-            background-color: #764ba2;
+            background-color: #11998e;
             color: white;
             padding: 10px 20px;
             border-radius: 25px;
@@ -79,7 +82,7 @@
         }
 
         .btn:hover {
-            background-color: #667eea;
+            background-color: #38ef7d;
             transform: translateY(-3px);
         }
     </style>
@@ -87,22 +90,20 @@
 <body>
 
     <div class="profile-card">
-        <!-- يمكنك تغيير هذه الصورة لاحقاً برابط صورتك الشخصية -->
-        <img class="profile-img" src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150" alt="الصورة الشخصية">
+        <!-- الإيموجي الوردي اللطيف هنا بدلاً من الصورة الشخصية -->
+        <div class="emoji-avatar">🌸</div>
         
-        <!-- غير اسمك هنا -->
-        <h1>اSARAH 👋</h1>
+        <!-- غيرت الاسم إلى سارة -->
+        <h1>سارة 👋</h1>
         
-        <!-- غير تخصصك أو ما تدرسه هنا -->
-        <div class="title">مطور ويب مستقبلي 💻</div>
+        <div class="title">مكتشفة ومبرمجة المستقبل 💻</div>
         
-        <!-- اكتب نبذة بسيطة عنك وعن شغفك -->
-        <p>أهلاً بك في مساحتي الخاصة على الإنترنت! أنا أتعلم تطوير المواقع حالياً، وهذا هو أول تصميم حقيقي أقوم بتخصيصه بنفسي باستخدام لغات الويب الأساسية.</p>
+        <p>أهلاً بك في مساحتي الخاصة على الإنترنت! أنا أتعلم تطوير المواقع حالياً، وهذا هو أول تصميم حقيقي أقوم بتخصيصه وتغيير ألوانه بنفسي.</p>
         
-        <!-- أضف روابط حساباتك لتواصل الناس معك -->
         <div class="social-links">
-            <a href="https://github.com" class="btn" target="_blank">جيت هب</a>
-            <a href="mailto:your-email@example.com" class="btn">راسلني</a>
+            <a href="https://github.com/sarahh201" class="btn" target="_blank">حسابي في جيت هب</a>
+            <!-- يمكنك تعديل البريد الإلكتروني لاحقاً إن أردتِ -->
+            <a href="mailto:sarah@example.com" class="btn">راسلني</a>
         </div>
     </div>
 
